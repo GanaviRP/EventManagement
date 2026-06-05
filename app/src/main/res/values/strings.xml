@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">EventManagement</string>
+    <string name="teamimage">EventManagement</string>
+    <string name="Wedding">
+        Package: 50k-90k\n
+        \n
+        \n
+        A grand wedding event\n
+        A Wedding doesn\'t have to be Expensive to be Memorable
+        </string>
+
+    <string name="birthday">A grand Birthday event</string>
+
+    <string name="reception">
+        Package: 50k-90k\n
+        \n
+        \n
+        A grand wedding reception event\n
+        A Wedding doesn\'t have to be Expensive to be Memorable
+        </string>
+
+    <string name="dj">  Package: 50k-90k\n
+        \n
+        \n
+        A grand dj event\n
+       </string>
+
+    <string name="conference">  Package: 50k-90k\n
+        \n
+        \n
+        A conference event\n
+
+    </string>
+    <string name="concert">  Package: 50k-90k\n
+        \n
+        \n
+        A grand concert event\n
+        </string>
+    <string name="appname">Image Slideshow</string>
+    <string name="stop">Stop</string>
+    <string name="start">Start</string>
+    <string name="Payment">
+        \n For Payment and other enquiry
+        \n You Can Contact:
+        \nEmail:Vivaventture@gmail.com
+        \nPhoneNumber:7090190050
+    </string>
+</resources>

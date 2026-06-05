@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Title for the Booking Page -->
+    <TextView
+        android:id="@+id/tv_booking_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Event Booking"
+        android:textSize="20sp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp" />
+
+    <!-- User Information Section -->
+    <EditText
+        android:id="@+id/et_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Your Name"
+        android:layout_below="@id/tv_booking_title"
+        android:layout_marginTop="16dp" />
+
+    <EditText
+        android:id="@+id/et_phone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Your Phone Number"
+        android:layout_below="@id/et_name"
+        android:layout_marginTop="16dp" />
+
+    <!-- Event Type Spinner -->
+    <TextView
+        android:id="@+id/tv_event_type"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Event Type"
+        android:layout_below="@id/et_phone"
+        android:layout_marginTop="16dp" />
+
+    <Spinner
+        android:id="@+id/spinner_event_type"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_event_type"
+        android:layout_marginTop="8dp" />
+
+    <!-- Venue Type Spinner -->
+    <TextView
+        android:id="@+id/tv_venue_type"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Venue Type"
+        android:layout_below="@id/spinner_event_type"
+        android:layout_marginTop="16dp" />
+
+    <Spinner
+        android:id="@+id/spinner_venue_type"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_venue_type"
+        android:layout_marginTop="8dp" />
+
+    <!-- Venue Spinner -->
+    <TextView
+        android:id="@+id/tv_venue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Venue"
+        android:layout_below="@id/spinner_venue_type"
+        android:layout_marginTop="16dp" />
+
+    <Spinner
+        android:id="@+id/spinner_venue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_venue"
+        android:layout_marginTop="8dp" />
+
+    <!-- Food Items Spinner -->
+    <TextView
+        android:id="@+id/tv_food_items"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Food Items"
+        android:layout_below="@id/spinner_venue"
+        android:layout_marginTop="16dp" />
+
+    <Spinner
+        android:id="@+id/spinner_food_items"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_food_items"
+        android:layout_marginTop="8dp" />
+
+    <!-- Number of Guests -->
+    <TextView
+        android:id="@+id/tv_num_guests"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Number of Guests"
+        android:layout_below="@id/spinner_food_items"
+        android:layout_marginTop="16dp" />
+
+    <EditText
+        android:id="@+id/et_num_guests"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter number of guests"
+        android:layout_below="@id/tv_num_guests"
+        android:layout_marginTop="8dp" />
+
+    <!-- Total Payable Amount -->
+    <TextView
+        android:id="@+id/tv_total_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Total Payable Amount"
+        android:layout_below="@id/et_num_guests"
+        android:layout_marginTop="16dp" />
+
+    <EditText
+        android:id="@+id/et_total_amount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter total amount"
+        android:layout_below="@id/tv_total_amount"
+        android:layout_marginTop="8dp" />
+
+    <!-- Date Picker Section -->
+    <Button
+        android:id="@+id/btn_pick_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pick a Date"
+        android:layout_below="@id/et_total_amount"
+        android:layout_marginTop="16dp" />
+
+    <!-- Booking Button -->
+    <Button
+        android:id="@+id/btn_book_now"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="120dp"
+        android:layout_marginBottom="26dp"
+        android:text="Book Now" />
+
+</RelativeLayout>

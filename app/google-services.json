@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "880132291838",
+    "project_id": "eventmanagement-bcf88",
+    "storage_bucket": "eventmanagement-bcf88.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:880132291838:android:ea26c289c504c5bbb7b9af",
+        "android_client_info": {
+          "package_name": "com.example.eventmanagement"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAADQHl3T438T6JyycKFZuAhHeSHxHv3Zk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,11 @@
+<!-- res/values/arrays.xml -->
+<resources>
+    <!-- Array for Event Types -->
+    <string-array name="event_types">
+        <item>Wedding</item>
+        <item>Birthday</item>
+        <item>Reception</item>
+        <item>Conference</item>
+        <item>Concert</item>
+    </string-array>
+</resources>

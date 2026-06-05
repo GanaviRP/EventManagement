@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <Button
+        android:id="@+id/btn_manage_bookings"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Manage Bookings"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btn_manage_events"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Manage Events"
+        android:layout_below="@id/btn_manage_bookings"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btn_manage_users"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Manage Users"
+        android:layout_below="@id/btn_manage_events"
+        android:layout_marginBottom="16dp" />
+
+</RelativeLayout>
